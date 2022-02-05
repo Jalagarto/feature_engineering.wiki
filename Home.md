@@ -4,10 +4,10 @@ In order to calculate recommendations:
 We can use Permutation Feature Importance to calculate an score of feature importances.
 
 [Permutation feature importance - Scikit](https://scikit-learn.org/stable/modules/permutation_importance.html):  
-"Permutation feature importance is a model inspection technique that can be used  
+* "Permutation feature importance is a model inspection technique that can be used  
 for any fitted estimator when the data is tabular"  
 
-For the moment we are focused on tabular data for time series (tennis and Wind Farm classification algorithms).
+* For the moment we are focused on tabular data for time series (tennis and Wind Farm classification algorithms).
 
 #### Case example:  
 * We need to calculate some recommendations for the users. Knowing that there are 5 main features,

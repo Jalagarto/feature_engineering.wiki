@@ -24,9 +24,8 @@ Hypothesis:
 1. Apply feature importance, then do a mapping of the most important variables. Try to select no more than 5,
 cause we will have to try a grid of values for each feat. (i.e., for each feature value we try 5 values 
 per feature of the other ones). That means that we might end up with 20 cases per feat. value, what means
-100 predictions necessary to just get a map (or grid) of 5*5 values.
-
-We can later do a heat-map or just a grid table with results of the best value recommendations.
+100 predictions necessary to just get a map (or grid) of 5*5 values. We could later do a heat-map or just 
+a grid table with results of the best value recommendations.
 
 2. Evaluation of the methods: since the method is based on a classification algorithm, we could just evaluate
 the classification algorithm, which is a standard evaluation case (most algorithms already have a "best metric"

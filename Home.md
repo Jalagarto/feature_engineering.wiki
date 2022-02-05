@@ -20,6 +20,8 @@ We need a model that recommends the best mapping values for the best features
 
 * The algorithm used for the predictions is not relevant for the moment (we will try several).
 
+__________________
+
 Hypothesis:
 1. Apply feature importance, then do a mapping of the most important variables. Try to select no more than 5,
 cause we will have to try a grid of values for each feat. (i.e., for each feature value we try 5 values 

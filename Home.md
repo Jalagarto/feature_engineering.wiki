@@ -9,16 +9,16 @@ for any fitted estimator when the data is tabular"
 
 For the moment we are focused on tabular data for time series (tennis and Wind Farm classification algorithms).
 
-Case example:  
-We need to calculate some recommendations for the users. Knowing that there are 5 main features,
+#### Case example:  
+* We need to calculate some recommendations for the users. Knowing that there are 5 main features,
 we want to map what values of these features are the most recommended ones. For example, if the 
 Turbine is OFF what window values would be optimal to ensure the right Reset of it.  
 Examples: wind should be between 10 and 60 knots; Oil temp. should be hotter than 30ºC, etc.
 
-I found many info about Feature Importance, but what we need is a step forward.
+* I found many info about Feature Importance, but what we need is a step forward.
 We need a model that recommends the best mapping values for the best features
 
-The algorithm used for the predictions is not relevant for the moment (we will try several).
+* The algorithm used for the predictions is not relevant for the moment (we will try several).
 
 Hypothesis:
 1. Apply feature importance, then do a mapping of the most important variables. Try to select no more than 5,
